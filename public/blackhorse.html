@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+    rel="stylesheet" />
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "on-tertiary-fixed": "#291801",
+            "surface-dim": "#d8dadc",
+            "on-secondary-fixed": "#111c2c",
+            "tertiary-fixed-dim": "#e2c19b",
+            "outline": "#747781",
+            "inverse-surface": "#2d3133",
+            "on-surface": "#191c1e",
+            "surface-container-low": "#f2f4f6",
+            "surface": "#f7f9fb",
+            "primary-container": "#002d62",
+            "surface-container-high": "#e6e8ea",
+            "secondary-container": "#d5e0f7",
+            "surface-container-lowest": "#ffffff",
+            "inverse-primary": "#abc7ff",
+            "on-primary-fixed": "#001b3f",
+            "on-primary-container": "#7796d1",
+            "on-secondary-container": "#586377",
+            "on-surface-variant": "#43474f",
+            "on-tertiary-fixed-variant": "#594325",
+            "error": "#ba1a1a",
+            "secondary-fixed": "#d8e3fa",
+            "primary-fixed": "#d7e2ff",
+            "surface-bright": "#f7f9fb",
+            "surface-tint": "#3e5e95",
+            "secondary": "#545f72",
+            "tertiary": "#261601",
+            "background": "#f7f9fb",
+            "outline-variant": "#c4c6d1",
+            "inverse-on-surface": "#eff1f3",
+            "tertiary-fixed": "#ffddb6",
+            "on-secondary": "#ffffff",
+            "on-error-container": "#93000a",
+            "on-primary-fixed-variant": "#24467c",
+            "primary": "#00193c",
+            "surface-container": "#eceef0",
+            "on-primary": "#ffffff",
+            "on-tertiary": "#ffffff",
+            "on-background": "#191c1e",
+            "surface-variant": "#e0e3e5",
+            "on-tertiary-container": "#ae906d",
+            "error-container": "#ffdad6",
+            "on-secondary-fixed-variant": "#3c475a",
+            "primary-fixed-dim": "#abc7ff",
+            "tertiary-container": "#3e2a0f",
+            "surface-container-highest": "#e0e3e5",
+            "on-error": "#ffffff",
+            "secondary-fixed-dim": "#bcc7dd"
+          },
+          fontFamily: {
+            "headline": ["Inter"],
+            "body": ["Inter"],
+            "label": ["Inter"]
+          },
+          borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+        },
+      },
+    }
+  </script>
+  <style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+
+    .glass-nav {
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .silk-gradient {
+      background: linear-gradient(135deg, #00193c 0%, #002d62 100%);
+    }
+  </style>
+</head>
+
+<body class="bg-surface text-on-surface font-body selection:bg-tertiary-fixed selection:text-on-tertiary-fixed">
+  <!-- Top Navigation Bar -->
+  <nav
+    class="fixed top-0 w-full z-50 bg-white/60 backdrop-blur-xl border-b border-blue-900/10 shadow-[0_4px_24px_rgba(0,25,60,0.04)]">
+    <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+      <div class="text-xl font-bold tracking-tighter text-blue-950 uppercase font-headline">
+        Sovereign Tax
+      </div>
+      <div class="hidden md:flex items-center space-x-10 font-['Inter'] tracking-tight font-medium text-sm">
+        <a class="text-blue-900 font-semibold border-b-2 border-amber-400 pb-1" href="#">Home</a>
+        <a class="text-slate-600 hover:text-blue-900 transition-colors" href="#">Services</a>
+        <a class="text-slate-600 hover:text-blue-900 transition-colors" href="#">Resources</a>
+      </div>
+      <button
+        class="silk-gradient text-white px-6 py-2.5 rounded-md font-medium text-sm hover:opacity-90 active:scale-95 transition-all duration-300">
+        Contact Us
+      </button>
+    </div>
+  </nav>
+  <main>
+    <!-- Hero Section -->
+    <section class="relative min-h-[921px] flex items-center pt-20 overflow-hidden bg-surface">
+      <div class="max-w-7xl mx-auto px-8 w-full grid md:grid-cols-12 gap-12 items-center">
+        <div class="md:col-span-7 z-10">
+          <span
+            class="inline-block py-1 px-3 bg-secondary-container text-on-secondary-container text-[10px] font-bold tracking-[0.15em] uppercase rounded mb-6">
+            Institutional Excellence
+          </span>
+          <h1 class="text-6xl md:text-7xl font-headline font-extrabold text-primary leading-[1.05] tracking-tight mb-8">
+            Strategic Tax <br />Solutions for the <br /><span class="text-on-primary-container">Modern Enterprise</span>
+          </h1>
+          <p class="text-lg md:text-xl text-on-surface-variant leading-relaxed mb-10 max-w-xl">
+            Navigating the complexities of sovereign taxation with precision, authority, and unmatched technical
+            expertise for global corporations.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <button
+              class="silk-gradient text-white px-8 py-4 rounded-md font-semibold text-base flex items-center justify-center gap-2 hover:opacity-90 transition-all">
+              Consult Now
+              <span class="material-symbols-outlined text-lg">arrow_forward</span>
+            </button>
+            <button
+              class="bg-surface-container-highest text-on-surface px-8 py-4 rounded-md font-semibold text-base hover:bg-surface-container-high transition-all">
+              View Methodology
+            </button>
+          </div>
+        </div>
+        <div class="md:col-span-5 relative h-full flex justify-end">
+          <div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden shadow-2xl">
+            <img alt="Professional Consultation" class="w-full h-full object-cover"
+              data-alt="Professional business consultant in a sharp suit discussing tax strategy with clients in a high-end, minimalist glass office during daytime"
+              src="https://lh3.googleusercontent.com/aida-public/AB6AXuAa0bYiIBXtoeDJPQ9p_0I3GGbTh9yjlA57M7uQDEX19nJ9S2mZChFDFiiOptUOKO4KcrkP4UXMGptM-RAg5iqEKDWmAaHZ6aZ6svU0WlzpzJ5WC7RdC-oihNGEPUOXsbHnXNGd5b8oiBL3VE8qg8FLY5atvyamdxK6Xli5ldMmt847pgctNV1YNRABrEcWhrIuVjjBxqUSc6hDiCKAul4T3UiEephDeg2Ju4y3kF_tflhYeXTSJVrcEG5uDwIxBMCyv0imvX_BlkI" />
+            <div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+          </div>
+          <!-- Decorative Element -->
+          <div class="absolute -bottom-6 -left-6 w-32 h-32 bg-tertiary-fixed rounded-xl -z-10 opacity-50"></div>
+        </div>
+      </div>
+    </section>
+    <!-- Services Bento Grid -->
+    <section class="py-32 bg-surface-container-low">
+      <div class="max-w-7xl mx-auto px-8">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-20 gap-8">
+          <div class="max-w-2xl">
+            <h2 class="text-4xl font-headline font-bold text-primary mb-6">Expertise Across Jurisdictions</h2>
+            <p class="text-on-surface-variant text-lg leading-relaxed">
+              Our specialized practices provide deep technical insight into the most demanding tax environments
+              worldwide, ensuring compliance and capital efficiency.
+            </p>
+          </div>
+          <a class="text-on-tertiary-fixed-variant font-bold border-b-2 border-tertiary-fixed pb-1 hover:text-primary transition-all"
+            href="#">View All Services</a>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <!-- Corporate Tax -->
+          <div class="bg-surface-container-lowest p-10 rounded-xl group hover:bg-primary transition-all duration-500">
+            <div
+              class="w-12 h-12 bg-primary-fixed flex items-center justify-center rounded mb-8 group-hover:bg-white/10 transition-colors">
+              <span class="material-symbols-outlined text-primary group-hover:text-white"
+                data-icon="domain">domain</span>
+            </div>
+            <h3 class="text-2xl font-headline font-bold mb-4 group-hover:text-white transition-colors">Corporate Tax
+            </h3>
+            <p class="text-on-surface-variant group-hover:text-white/80 transition-colors leading-relaxed mb-8">
+              Sophisticated structuring for multi-national entities, focusing on deferred tax optimization and
+              legislative alignment.
+            </p>
+            <div
+              class="flex items-center gap-2 text-primary group-hover:text-tertiary-fixed font-bold text-sm uppercase tracking-widest">
+              Learn More
+              <span class="material-symbols-outlined text-sm">east</span>
+            </div>
+          </div>
+          <!-- International Tax -->
+          <div class="bg-surface-container-lowest p-10 rounded-xl group hover:bg-primary transition-all duration-500">
+            <div
+              class="w-12 h-12 bg-primary-fixed flex items-center justify-center rounded mb-8 group-hover:bg-white/10 transition-colors">
+              <span class="material-symbols-outlined text-primary group-hover:text-white"
+                data-icon="public">public</span>
+            </div>
+            <h3 class="text-2xl font-headline font-bold mb-4 group-hover:text-white transition-colors">International Tax
+            </h3>
+            <p class="text-on-surface-variant group-hover:text-white/80 transition-colors leading-relaxed mb-8">
+              Cross-border advisory covering treaty interpretations, transfer pricing, and permanent establishment risk
+              mitigation.
+            </p>
+            <div
+              class="flex items-center gap-2 text-primary group-hover:text-tertiary-fixed font-bold text-sm uppercase tracking-widest">
+              Learn More
+              <span class="material-symbols-outlined text-sm">east</span>
+            </div>
+          </div>
+          <!-- Wealth Management -->
+          <div class="bg-surface-container-lowest p-10 rounded-xl group hover:bg-primary transition-all duration-500">
+            <div
+              class="w-12 h-12 bg-primary-fixed flex items-center justify-center rounded mb-8 group-hover:bg-white/10 transition-colors">
+              <span class="material-symbols-outlined text-primary group-hover:text-white"
+                data-icon="account_balance_wallet">account_balance_wallet</span>
+            </div>
+            <h3 class="text-2xl font-headline font-bold mb-4 group-hover:text-white transition-colors">Wealth Management
+            </h3>
+            <p class="text-on-surface-variant group-hover:text-white/80 transition-colors leading-relaxed mb-8">
+              Bespoke tax strategies for high-net-worth individuals and family offices, ensuring generational wealth
+              preservation.
+            </p>
+            <div
+              class="flex items-center gap-2 text-primary group-hover:text-tertiary-fixed font-bold text-sm uppercase tracking-widest">
+              Learn More
+              <span class="material-symbols-outlined text-sm">east</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Why Choose Us / Expertise Section -->
+    <section class="py-32 bg-surface">
+      <div class="max-w-7xl mx-auto px-8 grid md:grid-cols-2 gap-24 items-center">
+        <div class="order-2 md:order-1 relative">
+          <div class="grid grid-cols-2 gap-4">
+            <div class="space-y-4 pt-12">
+              <div class="aspect-square bg-surface-container-high rounded-xl overflow-hidden">
+                <img alt="Architecture" class="w-full h-full object-cover grayscale opacity-80"
+                  data-alt="Modern architectural lines of a high-rise financial district building reflected in glass during clear sky day"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5gdsQ31dwDiest6B-xtBRy9yhOuApI9my9yyspbb24ORwRWC7ajEe-OeO80qoSCi97k1mcCJ7gizgmT_eVS62Sk1Wkt0NyM34Dxs3_PKN6MYk7esGJEw7LtUFMz_OntkcQEqWlsJ6JnebzB5qyL0htdPrQ7MPpyKaQfeOK4zpvKyX5gW5qd2ZvIFQ8_sEFPc33HWtIfyv-6gAS600p5eIZTEZ83YMW3kDnLtNpOCUHu7BOyrl374yhOR017MYdv_4Z9OP9hoCd7Q" />
+              </div>
+              <div class="p-8 bg-tertiary-fixed rounded-xl flex flex-col justify-end min-h-[200px]">
+                <span class="text-4xl font-headline font-extrabold text-on-tertiary-fixed mb-2">98%</span>
+                <p class="text-sm font-bold text-on-tertiary-fixed-variant uppercase tracking-wider">Compliance Rate</p>
+              </div>
+            </div>
+            <div class="space-y-4">
+              <div class="p-8 bg-primary rounded-xl flex flex-col justify-end min-h-[200px]">
+                <span class="text-4xl font-headline font-extrabold text-white mb-2">25+</span>
+                <p class="text-sm font-bold text-primary-fixed-dim uppercase tracking-wider">Years Experience</p>
+              </div>
+              <div class="aspect-[3/4] bg-surface-container-high rounded-xl overflow-hidden">
+                <img alt="Expert" class="w-full h-full object-cover"
+                  data-alt="Close up of a professional analyst reviewing complex financial documents with a fountain pen on a mahogany desk"
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9se_1QfPVJCp83xMuR7WreLIVx3ETigRMPAF4Gq2BX178ovAQK1wTobRIXi9JdC6Wztxowx4ZS9u1zUyLlYlmlmaF9_pDIA1tjYFl_qgCnF0chSlbYr5wn8EVQPfHBR_wGYELwLSOWSyZNVc9u_3NSp_1CP7u40wieabYFH69t-rxxnPxaEKigaqVVLkcAqthFPdPs5ypEJFEFJPeg8YYVyovAuvey0eLG0QttRv1Y_rDiEDBOm8cFjqUF3lcNBApI363BUTIy8I" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="order-1 md:order-2">
+          <span class="text-primary font-bold tracking-[0.2em] uppercase text-xs mb-6 block">Why Sovereign
+            Authority</span>
+          <h2 class="text-4xl md:text-5xl font-headline font-extrabold text-primary mb-10 leading-tight">Elite
+            Compliance &amp; <br />Intellectual Integrity</h2>
+          <div class="space-y-12">
+            <div class="flex gap-6">
+              <span class="material-symbols-outlined text-3xl text-tertiary-fixed-dim" data-icon="verified_user"
+                data-weight="fill">verified_user</span>
+              <div>
+                <h4 class="text-xl font-bold mb-2">Absolute Compliance</h4>
+                <p class="text-on-surface-variant leading-relaxed">Our zero-tolerance approach to risk ensures your
+                  enterprise remains insulated from regulatory volatility.</p>
+              </div>
+            </div>
+            <div class="flex gap-6">
+              <span class="material-symbols-outlined text-3xl text-tertiary-fixed-dim" data-icon="insights"
+                data-weight="fill">insights</span>
+              <div>
+                <h4 class="text-xl font-bold mb-2">Proactive Foresight</h4>
+                <p class="text-on-surface-variant leading-relaxed">We analyze upcoming legislative shifts months before
+                  they hit the docket, preparing your capital for tomorrow.</p>
+              </div>
+            </div>
+            <div class="flex gap-6">
+              <span class="material-symbols-outlined text-3xl text-tertiary-fixed-dim" data-icon="gavel"
+                data-weight="fill">gavel</span>
+              <div>
+                <h4 class="text-xl font-bold mb-2">Technical Authority</h4>
+                <p class="text-on-surface-variant leading-relaxed">Staffed by former treasury officials and Big Four
+                  partners who understand the nuance of sovereign law.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- CTA Section -->
+    <section class="py-24 max-w-7xl mx-auto px-8">
+      <div class="silk-gradient rounded-xl p-12 md:p-20 text-center relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-white/5 rounded-full -mr-32 -mt-32 blur-3xl"></div>
+        <h2 class="text-3xl md:text-5xl font-headline font-bold text-white mb-8 relative z-10">Secure Your Strategic
+          Advantage</h2>
+        <p class="text-primary-fixed-dim text-lg mb-12 max-w-2xl mx-auto relative z-10">
+          Schedule a private consultation with our principal advisors to review your current tax structure and identify
+          untapped efficiencies.
+        </p>
+        <div class="flex flex-col sm:flex-row justify-center gap-6 relative z-10">
+          <button
+            class="bg-tertiary-fixed text-on-tertiary-fixed px-10 py-4 rounded-md font-bold hover:bg-tertiary-fixed-dim transition-all active:scale-95">
+            Inquire Now
+          </button>
+          <button
+            class="border border-white/20 text-white px-10 py-4 rounded-md font-bold hover:bg-white/10 transition-all">
+            Our Process
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- Footer -->
+  <footer class="bg-slate-50 border-t border-blue-900/5">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-16 max-w-7xl mx-auto font-['Inter']">
+      <div class="col-span-1 md:col-span-1">
+        <div class="text-lg font-bold text-blue-950 mb-6 uppercase">Sovereign Tax</div>
+        <p class="text-slate-500 text-sm leading-relaxed mb-6">
+          Professional taxation advisory for modern enterprises requiring sovereign-level expertise and technical
+          precision.
+        </p>
+      </div>
+      <div>
+        <h5 class="font-bold text-blue-950 mb-6">Practice Areas</h5>
+        <ul class="space-y-4">
+          <li><a class="text-slate-500 hover:text-blue-700 underline-offset-4 hover:underline transition-all"
+              href="#">Corporate Strategy</a></li>
+          <li><a class="text-slate-500 hover:text-blue-700 underline-offset-4 hover:underline transition-all"
+              href="#">Global Compliance</a></li>
+          <li><a class="text-slate-500 hover:text-blue-700 underline-offset-4 hover:underline transition-all"
+              href="#">Audit Defense</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 class="font-bold text-blue-950 mb-6">Resources</h5>
+        <ul class="space-y-4">
+          <li><a class="text-slate-500 hover:text-blue-700 underline-offset-4 hover:underline transition-all"
+              href="#">Tax Insights</a></li>
+          <li><a class="text-slate-500 hover:text-blue-700 underline-offset-4 hover:underline transition-all"
+              href="#">Case Studies</a></li>
+          <li><a class="text-slate-500 hover:text-blue-700 underline-offset-4 hover:underline transition-all"
+              href="#">Policy Alerts</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 class="font-bold text-blue-950 mb-6">Support</h5>
+        <ul class="space-y-4 text-sm">
+          <li><a class="text-slate-500 hover:text-blue-700 underline-offset-4 hover:underline transition-all"
+              href="#">Privacy Policy</a></li>
+          <li><a class="text-slate-500 hover:text-blue-700 underline-offset-4 hover:underline transition-all"
+              href="#">Terms of Service</a></li>
+          <li><a class="text-slate-500 hover:text-blue-700 underline-offset-4 hover:underline transition-all"
+              href="#">Accessibility</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto px-12 py-8 border-t border-slate-200">
+      <p class="text-slate-400 text-xs text-center">
+        © 2024 Sovereign Authority Taxation. All rights reserved. Registered US Federal Tax Agent.
+      </p>
+    </div>
+  </footer>
+</body>
+
+</html>
