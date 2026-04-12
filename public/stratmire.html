@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-background": "#191c1d",
+                        "outline": "#717975",
+                        "on-secondary-fixed-variant": "#005145",
+                        "tertiary-fixed-dim": "#e9c176",
+                        "surface-tint": "#42655b",
+                        "secondary": "#006b5c",
+                        "on-tertiary-fixed": "#261900",
+                        "on-surface": "#191c1d",
+                        "surface-variant": "#e1e3e4",
+                        "secondary-fixed": "#68fadd",
+                        "tertiary-fixed": "#ffdea5",
+                        "inverse-surface": "#2e3132",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-container": "#ab8844",
+                        "inverse-primary": "#a8cfc2",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e1e3e4",
+                        "primary": "#001510",
+                        "background": "#f8f9fa",
+                        "on-error": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "primary-container": "#052c24",
+                        "on-tertiary-fixed-variant": "#5d4201",
+                        "surface-container": "#edeeef",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-secondary-fixed": "#00201a",
+                        "primary-fixed": "#c4ebde",
+                        "surface-container-low": "#f3f4f5",
+                        "surface-dim": "#d9dadb",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed-dim": "#44ddc1",
+                        "on-primary-container": "#70958a",
+                        "surface-container-high": "#e7e8e9",
+                        "tertiary-container": "#342300",
+                        "on-tertiary-fixed": "#261900",
+                        "on-primary-fixed": "#00201a",
+                        "surface-bright": "#f8f9fa",
+                        "tertiary": "#190f00",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#f8f9fa",
+                        "error": "#ba1a1a",
+                        "secondary-container": "#68fadd",
+                        "on-secondary-container": "#007261",
+                        "on-primary-fixed-variant": "#2a4d44",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#c1c8c4",
+                        "primary-fixed-dim": "#a8cfc2",
+                        "on-surface-variant": "#414846"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(12px);
+            border: 0.5px solid rgba(193, 200, 196, 0.2);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        :root {
+      --brand-green: #0a4d33; /* Approximated from image */
+    }
+    .bg-brand-green {
+      background-color: var(--brand-green);
+    }
+    .text-brand-green {
+      color: var(--brand-green);
+    }
+    </style>
+</head>
+<body class="bg-background font-body text-on-background selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- TopNavBar -->
+<nav class="bg-white/60 dark:bg-[#001510]/60 backdrop-blur-xl docked full-width top-0 sticky z-50 shadow-[0_20px_40px_rgba(25,28,29,0.06)] tonal-shift bg-surface-container-low">
+<div class="flex justify-between items-center w-full px-8 py-4 max-w-screen-2xl mx-auto">
+<div class="text-xl font-bold tracking-tighter text-[#001510] dark:text-white font-headline">Stratmire Capital Partner LLC.</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#006b5c] font-medium transition-all" href="#">Home</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#006b5c] font-medium transition-all" href="#">About Us</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#006b5c] font-medium transition-all" href="#">Loan Programs</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#006b5c] font-medium transition-all" href="#">Contact Us</a>
+</div>
+<div class="flex items-center gap-4">
+<!-- <button class="text-slate-600 dark:text-slate-400 hover:text-[#006b5c] transition-all px-4 py-2 font-medium">Login</button> -->
+<button class="bg-primary text-on-primary px-6 py-2.5 rounded-md font-semibold transition-transform active:scale-95 shadow-sm">Login</button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[921px] min-h-[600px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="Modern professional office interior with large windows, minimalist design, and soft cinematic lighting creating a secure corporate atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqSd6W3_EUc2k95Nls2UidzmbwwGw4d6Jsh4mEVf9Ou4aFUMDa1breyTzbSwQMJLbcaq_S4fR8yXU0vbnboBGLBmOOr-XflKvpKJR_JTWw0ydj6wB8zBlAj3U3rfS2jMfH8u089rs8aTG8jrtQAts-JZBbXpNO4E6zgpncBhpTWfvlP-csqZPnFF6xHNlHlS-fT3nxZiWN2Y6kvV4_F6weqVcHrMe8DgG_alPObYZH6dHNKkeK83XsyEQt-eG8VPXxDcIH3of6Iro"/>
+<div class="absolute inset-0 bg-gradient-to-br from-primary via-primary/80 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-screen-2xl mx-auto px-8 w-full">
+<div class="max-w-3xl">
+<h1 class="text-white font-headline font-extrabold text-5xl md:text-7xl leading-tight tracking-tighter mb-6">
+                        Securing Your Future <br/>Through Private Capital.
+                    </h1>
+<p class="text-primary-fixed/80 text-xl md:text-2xl mb-10 max-w-xl leading-relaxed">
+                        The ultimate vault for high-liquidity loans and institutional lending partnerships. Sophisticated capital, simplified.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-secondary-container text-on-secondary-container px-8 py-4 rounded-md font-bold text-lg hover:brightness-105 transition-all shadow-xl shadow-secondary/10">
+                            Apply for Loan
+                        </button>
+<button class="bg-white/10 backdrop-blur-md text-white border border-white/20 px-8 py-4 rounded-md font-bold text-lg hover:bg-white/20 transition-all">
+                            Partner as Lender
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Trust Badges -->
+<!-- <section class="bg-surface-container-low py-12">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="flex flex-wrap justify-between items-center gap-8 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+<span class="font-headline font-extrabold text-2xl">FORBES</span>
+<span class="font-headline font-extrabold text-2xl">BLOOMBERG</span>
+<span class="font-headline font-extrabold text-2xl">FINANCIAL TIMES</span>
+<span class="font-headline font-extrabold text-2xl">TECHCRUNCH</span>
+<span class="font-headline font-extrabold text-2xl">REUTERS</span>
+</div>
+</div>
+</section> -->
+<!-- CTA Pathways (Lenders & Users) -->
+<section class="py-24 bg-background">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="grid md:grid-cols-2 gap-8">
+<!-- User Path -->
+<div class="group relative p-12 bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm transition-all hover:shadow-2xl hover:translate-y-[-4px]">
+<div class="absolute top-0 right-0 p-8">
+<span class="material-symbols-outlined text-secondary text-6xl opacity-10 group-hover:opacity-20 transition-opacity">person</span>
+</div>
+<h3 class="font-headline text-3xl font-bold mb-4 text-primary">For Borrowers</h3>
+<p class="text-on-surface-variant text-lg mb-8 max-w-md">Access competitive rates and streamlined approvals for residential, commercial, and bridge financing.</p>
+<ul class="space-y-4 mb-10">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary font-bold">check_circle</span>
+<span class="font-medium">Rates starting at 4.25% APR</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary font-bold">check_circle</span>
+<span class="font-medium">24-hour approval turnaround</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary font-bold">check_circle</span>
+<span class="font-medium">No hidden origination fees</span>
+</li>
+</ul>
+<button class="flex items-center gap-2 font-bold text-secondary hover:gap-4 transition-all">
+                            Start Application <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+<!-- Lender Path -->
+<div class="group relative p-12 bg-primary text-white rounded-xl overflow-hidden shadow-xl transition-all hover:translate-y-[-4px]">
+<div class="absolute top-0 right-0 p-8">
+<span class="material-symbols-outlined text-secondary text-6xl opacity-20 group-hover:opacity-40 transition-opacity">account_balance</span>
+</div>
+<h3 class="font-headline text-3xl font-bold mb-4">For Lenders</h3>
+<p class="text-primary-fixed/60 text-lg mb-8 max-w-md">Deploy capital into high-yield, secured loan portfolios with complete transparency and risk management.</p>
+<ul class="space-y-4 mb-10">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary font-bold">verified</span>
+<span class="font-medium text-primary-fixed">Institutional grade vetting</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary font-bold">verified</span>
+<span class="font-medium text-primary-fixed">Automated yield distribution</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary font-bold">verified</span>
+<span class="font-medium text-primary-fixed">Real-time risk analytics</span>
+</li>
+</ul>
+<button class="flex items-center gap-2 font-bold text-secondary-fixed hover:gap-4 transition-all">
+                            Institutional Access <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid Stats/Features -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="mb-16 text-center">
+<h2 class="font-headline text-4xl md:text-5xl font-extrabold text-primary mb-4 tracking-tight">The Power of the Vault</h2>
+<p class="text-on-surface-variant text-xl">Institutional precision meets digital ease.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-4 h-auto md:h-[600px]">
+<div class="md:col-span-2 md:row-span-2 bg-primary rounded-xl p-10 flex flex-col justify-end relative overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover opacity-40" data-alt="Close-up of a professional handshake in a sunlit modern office, symbolizing a successful financial partnership" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCom6uMUkc6jB5SNw8CqMCPmjSN7V_ao_Z9P8rF1PWsH6K3Zh5HNkOmVE4JEgW7nUAD-v4jvQJ6LQFEAuWx6-bxHNfC_7th0Oaza-vD6DIJ9mLRZSs_Juon_pW6fykfdIfAqwoUrDvTJTDyqfnwQsP7t_awyYF2V4OFNCP-Tu6_SepMDsR6rA8OQnFYhtgPG48_Kh2nSl84VNctWvQ62ZcdttjL5bAaHE7TJs5C2VmoHHqHamwy1hrNN-VexGr7WTW4aL-_FR5Y6kE"/>
+<div class="relative z-10">
+<span class="text-6xl font-headline font-black text-secondary-fixed mb-2">$4.2B+</span>
+<h4 class="text-2xl font-headline font-bold text-white mb-2">Capital Deployed</h4>
+<p class="text-primary-fixed/70">Connecting institutional liquidity to high-quality credit opportunities globally.</p>
+</div>
+</div>
+<div class="md:col-span-2 bg-surface-container-lowest rounded-xl p-8 flex items-center gap-6 shadow-sm">
+<div class="bg-secondary-container/20 p-4 rounded-full">
+<span class="material-symbols-outlined text-secondary text-4xl" data-weight="fill">shield_with_heart</span>
+</div>
+<div>
+<h4 class="text-xl font-headline font-bold text-primary mb-1">Encrypted Security</h4>
+<p class="text-on-surface-variant">Bank-grade AES-256 encryption for every transaction.</p>
+</div>
+</div>
+<div class="bg-surface-bright rounded-xl p-8 shadow-sm flex flex-col justify-between">
+<span class="material-symbols-outlined text-secondary text-3xl">bolt</span>
+<div>
+<h4 class="text-lg font-headline font-bold text-primary">Instant Quotes</h4>
+<p class="text-sm text-on-surface-variant">Real-time market analytics.</p>
+</div>
+</div>
+<div class="bg-secondary text-white rounded-xl p-8 flex flex-col justify-between">
+<span class="material-symbols-outlined text-white text-3xl">public</span>
+<div>
+<h4 class="text-lg font-headline font-bold">Global Reach</h4>
+<p class="text-sm text-white/80">Operatonal in 42 countries.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-24 bg-background overflow-hidden">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-2xl">
+<h2 class="font-headline text-4xl font-extrabold text-primary mb-4">Trusted by Market Leaders</h2>
+<p class="text-on-surface-variant text-xl">Hear from the fund managers and property developers who rely on our capital ecosystem.</p>
+</div>
+<div class="flex gap-2">
+<button class="w-12 h-12 rounded-full border border-outline/20 flex items-center justify-center hover:bg-surface-container-high transition-all">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center hover:brightness-125 transition-all">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="flex gap-8 overflow-visible">
+<div class="min-w-[400px] bg-surface-container-low p-10 rounded-xl">
+<div class="flex gap-1 text-tertiary mb-6">
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+</div>
+<p class="text-xl italic text-primary mb-8 font-medium">"The Private Vault transformed our bridge financing speed. What took weeks now takes 48 hours. Unmatched liquidity."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-slate-300 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a senior male executive in a charcoal suit, professional profile picture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPRVrFq8HDWaN5NZgzzrw8X4OUgj0pc_N8tFc0HPja55ypJu7QHW9C5VRqP53zDUacwZ8GHfEqTezyTm-mVFlOoiPLmwd8ukDTa-cpXMmruCctceqPzn1znRisp0PcCDNVJQU-dycmSDFiz5S32JnZXrf4jyvrjySBmPbIgrAMdI02t2v7-arIaqhMq9pAzEWr18t4ff0cAXXbauTMeCrZ__LpV_1BP0Uuqvsq9j7H2d3nq1WUR9JzOmaxTiKIR1yHwfuOTwNIoUE"/>
+</div>
+<div>
+<h5 class="font-bold text-primary">Marcus Thorne</h5>
+<p class="text-sm text-on-surface-variant">Director, Thorne Development Group</p>
+</div>
+</div>
+</div>
+<div class="min-w-[400px] bg-surface-container-low p-10 rounded-xl">
+<div class="flex gap-1 text-tertiary mb-6">
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+<span class="material-symbols-outlined" data-weight="fill">star</span>
+</div>
+<p class="text-xl italic text-primary mb-8 font-medium">"As a lender, the transparency is refreshing. The dashboard provides granular insights into every loan performance."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-slate-300 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a successful female financial advisor, confident smiling expression, corporate setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_sWHr1mptzC0YyuNRjL9m9edN0OvD5tH_pwGpQXBMSGLShB6oDQiFoPpn4tqq5nMWgfp3lRqlxg4MQflXoC6BgDHNMJUiPUAdiLk-BA5ztOouyLEM1BAuQOqMpTiYZzvm1vt8OW9g-OA0CSOxy1AWD_nV1wsW1_e2QrC7hdCdzavNR5H4qendgnee0FRO_6cnN0DEPpDDtq9xQ7tsSOYAFWsp4wVBoxZKWVih67Z6EBaoDDzYPZiWOBkPFVMtVK4t0DwkiT_0G60"/>
+</div>
+<div>
+<h5 class="font-bold text-primary">Elena Rodriguez</h5>
+<p class="text-sm text-on-surface-variant">Lead Portfolio Manager, AltCap Partners</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-24 bg-primary-container relative overflow-hidden">
+<div class="absolute inset-0 opacity-10">
+<div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] bg-secondary rounded-full blur-[120px]"></div>
+<div class="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] bg-secondary rounded-full blur-[120px]"></div>
+</div>
+<div class="relative z-10 max-w-4xl mx-auto px-8 text-center">
+<h2 class="font-headline text-4xl md:text-5xl font-extrabold text-white mb-6">Ready to enter the vault?</h2>
+<p class="text-primary-fixed/80 text-xl mb-12">Join thousands of professionals securing their financial future with institutional-grade capital solutions.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<button class="bg-secondary text-white px-10 py-4 rounded-md font-bold text-lg hover:brightness-110 transition-all">Create Free Account</button>
+<button class="bg-transparent text-white border border-white/20 px-10 py-4 rounded-md font-bold text-lg hover:bg-white/10 transition-all">Schedule Consultation</button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<!-- <!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Evergreen Capital Footer</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style data-purpose="custom-colors">
+    /* Adding custom color for the dark green theme */
+    
+  </style>
+<link crossorigin="anonymous" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" referrerpolicy="no-referrer" rel="stylesheet"/>
+</head> -->
+<body class="bg-gray-100 font-sans antialiased min-h-screen flex flex-col justify-end p-8">
+<!-- BEGIN: Footer Section -->
+<footer class="relative mt-32 w-full  mx-auto" data-purpose="main-footer">
+<!-- White Info Card (Overlapping) -->
+<div class="absolute -top-24 left-16 z-10 w-80 bg-white rounded-xl shadow-2xl p-8 text-center flex flex-col items-center gap-4 border border-gray-100" data-purpose="contact-card">
+<!-- Decorative layered card effect behind -->
+<div class="absolute top-4 left-4 right-4 bottom-4 bg-white rounded-xl shadow-lg -z-10 transform -rotate-3 scale-105 opacity-50"></div>
+<div class="absolute top-2 left-2 right-2 bottom-2 bg-white rounded-xl shadow-md -z-10 transform rotate-2 scale-105 opacity-50"></div>
+<!-- Logo Placeholder -->
+<div class="flex items-center justify-center gap-2 mb-2 w-full">
+<!-- SVG Placeholder for Logo Icon -->
+<svg class="w-8 h-10 text-brand-green" fill="currentColor" viewbox="0 0 24 32" xmlns="http://www.w3.org/2000/svg">
+<path d="M12 0C12 0 12 12 0 12C0 12 12 12 12 24C12 24 12 12 24 12C24 12 12 12 12 0Z"></path>
+<path d="M12 32L12 16" stroke="currentColor" stroke-width="2"></path>
+<path d="M4 20L12 16" stroke="currentColor" stroke-width="2"></path>
+<path d="M20 20L12 16" stroke="currentColor" stroke-width="2"></path>
+<path d="M4 8L12 16" stroke="currentColor" stroke-width="2"></path>
+<path d="M20 8L12 16" stroke="currentColor" stroke-width="2"></path>
+</svg>
+<div class="text-left leading-tight">
+<span class="block font-bold text-xl text-brand-green tracking-tight">Stratmire Capital</span>
+<span class="block font-semibold text-lg text-brand-green tracking-tight">Partners LLC.</span>
+</div>
+</div>
+<!-- NMLS -->
+<div class="text-gray-700 font-medium text-sm">
+        NMLS #1740471
+      </div>
+<!-- Contact Info -->
+<div class="flex flex-col gap-3 text-sm text-gray-800 w-full mt-2">
+<a class="flex items-center justify-center gap-2 hover:text-brand-green transition-colors" href="mailto:info@evergreencapital.com">
+<i class="fa-solid fa-envelope text-brand-green"></i>
+<span>info@evergreencapital.com</span>
+</a>
+<div class="flex items-start justify-center gap-2">
+<i class="fa-solid fa-location-dot text-brand-green mt-1"></i>
+<span class="text-center">3850 NE 29th Ave Suite 100,<br/>Aventura, FL 33180</span>
+</div>
+<a class="flex items-center justify-center gap-2 hover:text-brand-green transition-colors font-semibold" href="tel:+13058489336">
+<i class="fa-solid fa-phone text-brand-green"></i>
+<span>+1 305-848-9336</span>
+</a>
+</div>
+<!-- Footer Bottom Logos / Socials in Card -->
+<div class="flex items-center justify-between w-full mt-4 pt-4 border-t border-gray-100">
+<!-- AAPL Logo Placeholder -->
+<!-- <div class="text-brand-green font-bold text-xl flex items-center">
+<svg class="w-6 h-6 mr-1" fill="currentColor" viewbox="0 0 24 24"><path d="M12 2L2 22h20L12 2zm0 4.5l6.5 13h-13L12 6.5z"></path></svg>
+           AAPL
+        </div> -->
+<!-- Social Icons -->
+<div class="flex gap-2">
+<a class="w-8 h-8 rounded-full bg-brand-green text-white flex items-center justify-center hover:bg-opacity-80 transition-colors" href="#">
+<i class="fa-brands fa-facebook-f text-sm"></i>
+</a>
+<a class="w-8 h-8 rounded-full bg-brand-green text-white flex items-center justify-center hover:bg-opacity-80 transition-colors" href="#">
+<i class="fa-brands fa-instagram text-sm"></i>
+</a>
+<a class="w-8 h-8 rounded-full bg-brand-green text-white flex items-center justify-center hover:bg-opacity-80 transition-colors" href="#">
+<i class="fa-brands fa-linkedin-in text-sm"></i>
+</a>
+</div>
+</div>
+</div>
+<!-- End White Info Card -->
+<!-- Main Dark Green Footer Area -->
+<div class="bg-brand-green rounded-tl-[3rem] rounded-bl-xl rounded-r-xl pt-16 pb-12 px-12 md:pl-[450px] text-white flex flex-col md:flex-row justify-between gap-12" data-purpose="footer-content">
+<!-- Navigation Links Sections -->
+<div class="flex flex-col sm:flex-row gap-16 lg:gap-32 w-full mb-8 border-b border-white/20 pb-12 md:border-none md:pb-0">
+<!-- Quick Links -->
+<div class="flex flex-col gap-4">
+<h3 class="font-bold text-lg mb-2">Quick Links</h3>
+<ul class="flex flex-col gap-2 text-sm text-gray-200">
+<li><a class="hover:text-white transition-colors" href="#">Home</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Loan Programs</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Referral Partners</a></li>
+<!-- <li><a class="hover:text-white transition-colors" href="#">Blog</a></li> -->
+<li><a class="hover:text-white transition-colors" href="#">Contact Us</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Apply Now</a></li>
+<li><a class="hover:text-white transition-colors" href="#">FAQs</a></li>
+<!-- <li><a class="hover:text-white transition-colors" href="#">Sitemap</a></li> -->
+<!-- <li><a class="hover:text-white transition-colors" href="#">XML Sitemap</a></li> -->
+<li><a class="hover:text-white transition-colors" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<!-- Loan Programs -->
+<div class="flex flex-col gap-4">
+<h3 class="font-bold text-lg mb-2">Loan Programs</h3>
+<ul class="flex flex-col gap-2 text-sm text-gray-200">
+<li><a class="hover:text-white transition-colors" href="#">Business Funding</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Commercial Funding</a></li>
+<!-- <li><a class="hover:text-white transition-colors" href="#">Fix and Flip Loan</a></li> -->
+</ul>
+</div>
+</div>
+</div>
+<!-- Bottom Copyright Banner -->
+<div class="bg-brand-green mt-px rounded-b-xl px-12 md:pl-[450px] py-8 text-xs text-gray-300 border-t border-white/20" data-purpose="copyright-info">
+<div class="mb-4 text-sm text-white">
+<p>Copyrights © 2026 All Rights Reserved By</p>
+<p class="font-semibold mt-1">Stratmire Capital partners LLC. | Made With <span class="text-red-500">❤️</span> by WeBricks</p>
+</div>
+<p class="leading-relaxed opacity-80 max-w-3xl">
+        Stratmire Capital is a licensed private lender. We specialize in providing capital to real estate investors throughout the US and South America. Stratmire Capital reserves the right to amend rates and lending guidelines. All loan programs require qualification by the borrower and the property.
+      </p>
+</div>
+</footer>
+<!-- END: Footer Section -->
+</body></html>
+</body></html>
